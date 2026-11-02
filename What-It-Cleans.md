@@ -4,13 +4,13 @@
 |---|---|
 | **System & temp** | `%TEMP%`, `C:\Windows\Temp`, Windows Update download cache, thumbnail cache, DirectX shader cache |
 | **Browsers** | Chrome, Edge, Brave, Opera, Firefox — cache, code cache and GPU cache only. **Never** cookies, history or passwords |
-| **IDEs** | JetBrains, Visual Studio, VS Code, Xcode, Android Studio caches and logs; Android SDK caches and emulator snapshots |
-| **Package caches** | NuGet, npm, Yarn, pnpm, pip, Gradle, Maven, Cargo, Go, Playwright, Cypress, WinGet, Homebrew, Bun, Deno, Poetry, uv, Composer, CocoaPods, ... |
-| **Projects** | `bin`, `obj`, `.vs`, `node_modules`, `.next`, `target`, `__pycache__`, `.venv`, Gradle `build`, Unity `Library`, Unreal `Intermediate`, `.terraform`, `.dart_tool`, ... |
+| **IDEs** | JetBrains, ReSharper, Visual Studio, VS Code (incl. Insiders, Cursor), Xcode, Android Studio, Unity caches and logs; Android SDK caches and emulator snapshots |
+| **Package caches** | NuGet, npm, Yarn, pnpm, pip, Gradle, Maven, Cargo, Go, Playwright, Cypress, WinGet, Homebrew, Bun, Deno, Poetry, uv, Composer, CocoaPods, ccache, sccache, vcpkg, Hugging Face, ... |
+| **Projects** | `bin`, `obj`, `TestResults`, `.vs`, `node_modules`, `.next`, `target`, `__pycache__`, `.venv`, Gradle `build`, CMake `cmake-build-*`, `Pods`, `vendor`, Unity `Library`, Unreal `Intermediate`, `.terraform`, `.dart_tool`, ... |
 | **Git-ignored** | Any folder inside a Git repo that a `.gitignore` rule matches directly and that contains no tracked files |
 | **Docker** | Unused images, stopped containers, unused volumes, build cache |
 | **Registry** (Windows) | Recent-file lists and uninstall entries for software that is no longer installed |
-| **Logs** | Crash dumps, Windows Error Reporting archives |
+| **Logs** | Crash dumps, memory/kernel dumps, Windows Error Reporting archives |
 
 The full list lives in [builtin-rules.json](../../src/DevCleaner.Core/Rules/builtin-rules.json).
 

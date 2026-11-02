@@ -10,8 +10,6 @@ src/
   DevCleaner.Cli                System.CommandLine + Spectre.Console
 tests/
   DevCleaner.Tests              xUnit, real temp folders
-installer/
-  DevCleaner.wxs                WiX MSI definition
 ```
 
 ## Key abstractions

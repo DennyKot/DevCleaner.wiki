@@ -4,11 +4,11 @@ DevCleaner finds and safely reclaims developer disk junk: `node_modules`, `bin/o
 
 ## Pages
 
-- [[Installation]] – install the MSI or build from source
+- [[Installation]] – install, auto-update, or build from source
 - [[What It Cleans]] – categories and risk levels
 - [[CLI Reference]] – every command with examples
 - [[Custom Rules]] – add your own cleanup targets with JSON
 - [[Safety]] – what DevCleaner will never touch
 - [[Architecture]] – projects, abstractions, extension points
-- [[Releasing]] – how MSI releases are built and published
+- [[Releasing]] – how releases and updates are built and published
 - [[Contributing]]

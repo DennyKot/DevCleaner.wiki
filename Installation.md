@@ -3,13 +3,22 @@
 ## Windows installer (recommended)
 
 1. Open the repository's **Releases** page.
-2. Download `DevCleaner-<version>-x64.msi` and run it.
+2. Download `DevCleaner-win-Setup.exe` and run it.
 3. Start **DevCleaner** from the Start menu.
 
-The app is installed to `C:\Program Files\DevCleaner` and bundles the .NET runtime, so nothing else is required. Installing a newer MSI upgrades the existing installation. Uninstall via *Settings → Apps*.
+The app installs per-user to `%LocalAppData%\DevCleaner` (no admin rights needed) and bundles the .NET runtime, so nothing else is required. Uninstall via *Settings → Apps*.
 
-> The MSI is not code-signed yet, so Windows SmartScreen may show a warning. Choose *More info → Run anyway*.
+> The installer is not code-signed yet, so Windows SmartScreen may show a warning. Choose *More info → Run anyway*.
 
+### Automatic updates
+
+On every launch DevCleaner checks GitHub Releases in the background. If a newer version exists it is downloaded (as a small delta when possible) and installed silently after you close the app; the next launch runs the new version. Failures (e.g. offline) are ignored.
+
+Set `DEVCLEANER_NO_UPDATE=1` to disable update checks. Builds run from source and the portable zip never update.
+
+### Upgrading from 1.0.x (MSI)
+
+Versions up to 1.0.2 shipped as an MSI, which can't auto-update. Uninstall *DevCleaner* from *Settings → Apps* once, then install `DevCleaner-win-Setup.exe`. Settings in `%AppData%\DevCleaner` are kept.
 ## CLI
 
 Download `devcleaner-cli-<version>-win-x64.zip` from the same release, extract it, and add the folder to your `PATH`:

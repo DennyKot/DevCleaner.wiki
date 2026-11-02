@@ -2,7 +2,7 @@
 
 DevCleaner deletes files, so safety is built into the engine rather than the UI:
 
-- **Recycle Bin by default.** Permanent delete is opt-in.
+- **Permanent delete is a visible choice.** The GUI deletes permanently by default; uncheck **Delete permanently** to use the Recycle Bin. The CLI uses the Recycle Bin unless `--permanent` is passed.
 - **Dry run** shows exactly what would be removed without touching anything.
 - **Hard-coded guard** never deletes a drive root, your user profile, `Windows`, `Program Files`, AppData roots, `.ssh`, or any parent of them.
 - **No symlink or junction following.**
